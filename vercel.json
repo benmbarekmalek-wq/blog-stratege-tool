@@ -1,20 +1,3 @@
 {
-  "buildCommand": "npm run build",
-  "outputDirectory": "dist",
   "framework": "vite"
 }
-```
-
-✅ **Fichier 5/5 créé !**
-
----
-
-## 📁 Votre structure finale devrait ressembler à ça :
-```
-blog-stratege-tool/
-├── package.json
-├── index.html
-├── vercel.json
-└── src/
-    ├── main.jsx
-    └── App.jsx
